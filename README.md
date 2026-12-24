@@ -1,11 +1,13 @@
-[![Aseel Kreishan — UI/UX Designer and Visual Artist in Amman, Jordan](aseel.png)](https://aseelkreishan1997.github.io/Portfolio/)
+[![Aseel Kreishan — UI/UX designer and visual artist in Amman, Jordan. Open my portfolio.](identity.jpg)](https://aseelkreishan1997.github.io/Portfolio/)
 
-[**Portfolio ↗**](https://aseelkreishan1997.github.io/Portfolio/)　 /　 [LinkedIn](https://www.linkedin.com/in/aseel-kreishan-3894aa187/)　 /　 [Email me](mailto:Aseel.kreishan1997@gmail.com)
+<p align="center"><a href="https://aseelkreishan1997.github.io/Portfolio/"><strong>Portfolio ↗</strong></a>　 ·　 <a href="https://www.linkedin.com/in/aseel-kreishan-3894aa187/">LinkedIn</a>　 ·　 <a href="mailto:Aseel.kreishan1997@gmail.com">Email me</a></p>
 
-I design Arabic and English interfaces at **Ard Group**. My background in painting shapes how I use contrast, spacing, and movement to guide attention.
+I design Arabic and English interfaces at **Ard Group**. Whether I’m painting a skyline or laying out a dashboard, I start with the same question. **Where should the eye go first?**
 
-[![Qarar — Open the bilingual smart city prototype](qarar.png)](https://aseelkreishan1997.github.io/Portfolio/QararLandingPage.html)
+[![Qarar · قرار — Explore the bilingual smart city prototype](product.jpg)](https://aseelkreishan1997.github.io/Portfolio/QararLandingPage.html)
 
-**[Explore Qarar · قرار ↗](https://aseelkreishan1997.github.io/Portfolio/QararLandingPage.html)**
+**[Qarar · قرار ↗](https://aseelkreishan1997.github.io/Portfolio/QararLandingPage.html)**　 Scroll from the skyline into the control room. Switch languages to see how the interface adapts from right to left.
 
-Scroll from the city skyline into the control room. Then ask the assistant **“كم عدد التنبيهات النشطة؟”** to see how the prototype turns a busy dashboard into a single answer.
+[![Explore my paintings, drawings and film posters](artwork.jpg)](https://aseelkreishan1997.github.io/Portfolio/)
+
+**[Explore my portfolio ↗](https://aseelkreishan1997.github.io/Portfolio/)**　 Paintings, portraits, posters, and print work.
